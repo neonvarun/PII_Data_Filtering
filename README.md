@@ -20,21 +20,25 @@ A Flask web application that processes various file types (text, PDF, images, au
 ## Installation
 
 1. Clone this repository:
+
 ```bash
 git clone <repository-url>
 cd <repository-name>
 ```
 
 2. Create a virtual environment:
+
 ```bash
 python -m venv .venv
 ```
 
 3. Activate the virtual environment:
+
    - Windows: `.venv\Scripts\activate`
    - macOS/Linux: `source .venv/bin/activate`
 
 4. Install required packages:
+
 ```bash
 pip install -r requirements.txt
 ```
@@ -47,6 +51,7 @@ pip install -r requirements.txt
 ## Usage
 
 1. Start the Flask application:
+
 ```bash
 python app/app.py
 ```

@@ -1,13 +1,5 @@
 <!DOCTYPE html>
-<html la      {% with messages = get_flashed_messages()%}
-        {% if messages %}
-          <div class="alert alert-info" role="alert">
-            {% for message in messages %}
-              {{ message }}
-            {% endfor %}
-          </div>
-        {% endif %}
-      {% endwith %}
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -26,33 +18,46 @@
     <div class="container">
       <div class="header">
         <h1 class="text-center">Healthcare Privacy Project</h1>
-        <p class="text-center">Upload a document (.txt, .pdf), image (.jpg, .png) or audio files (.wav) to de-identify sensitive information.</p>
-        <p class="text-center text-muted">OCR support for images and audio transcription is available.</p>
+        <p class="text-center">
+          Upload a document (.txt, .pdf), image (.jpg, .png) or audio files
+          (.wav) to de-identify sensitive information.
+        </p>
+        <p class="text-center text-muted">
+          OCR support for images and audio transcription is available.
+        </p>
       </div>
 
-
-      {% with messages = get_flashed_messages() %}
-        {% if messages %}
-          <div class="alert alert-info" role="alert">
-            {% for message in messages %}
-              {{ messages }}
-            {% endfor %}
-          </div>
-        {% endif %}
-      {% endwith %}
+      {% with messages = get_flashed_messages() %} {% if messages %}
+      <div class="alert alert-info" role="alert">
+        {% for message in messages %} {{ messages }} {% endfor %}
+      </div>
+      {% endif %} {% endwith %}
 
       <div class="card">
         <div class="card-body">
-             <h5 class="card-title">Upload Document</h5>
-                <form method="post" enctype="multipart/form-data" action="{{ url_for('upload_file') }}">
-                    <div class="form-group">
-                        <input type="file" name="file" class="form-control-file" accept=".txt,.pdf,.jpg,.png,.wav,.flac">
-                        <small class="form-text text-muted">Supported formats: .txt, .pdf, .jpg, .png, .wav, .flac </small>
-                    </div>
-                       <button type="submit" class="btn btn-primary">Upload and Process</button>
-                </form>
+          <h5 class="card-title">Upload Document</h5>
+          <form
+            method="post"
+            enctype="multipart/form-data"
+            action="{{ url_for('upload_file') }}"
+          >
+            <div class="form-group">
+              <input
+                type="file"
+                name="file"
+                class="form-control-file"
+                accept=".txt,.pdf,.jpg,.png,.wav,.flac"
+              />
+              <small class="form-text text-muted"
+                >Supported formats: .txt, .pdf, .jpg, .png, .wav, .flac
+              </small>
             </div>
+            <button type="submit" class="btn btn-primary">
+              Upload and Process
+            </button>
+          </form>
         </div>
+      </div>
     </div>
   </body>
 </html>
