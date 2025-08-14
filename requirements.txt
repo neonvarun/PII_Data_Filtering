@@ -1,0 +1,9 @@
+Flask
+PyMuPDF
+pytesseract
+Pillow
+SpeechRecognition
+pydub
+presidio-analyzer
+presidio-anonymizer
+spacy

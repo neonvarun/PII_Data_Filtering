@@ -1,0 +1,7 @@
+This is a TEXT FILE.
+Patient Name: Varunkumar Singh
+Contact: (123) 456-7890
+Email: Varunkumar@example.com
+SSN: 123-45-6789
+Notes: Patient reports feeling better after the last visit.
+Address: Kalyan , Maharashtra , India 421301
